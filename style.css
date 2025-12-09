@@ -1,0 +1,75 @@
+body {                                       /* 전체 페이지 기본 스타일 */
+  margin: 0;                                 /* 페이지 바깥 여백 제거 */
+  padding: 0;                                /* 안쪽 여백 제거 */
+  font-family: 'Arial', sans-serif;         /* 글꼴 설정 */
+  background-color: #ffffff;                /* 배경은 흰색 */
+  color: #111;                               /* 글자색은 거의 검정에 가까운 회색 */
+}
+
+.navbar {                                    /* 상단 네비게이션 바 */
+  display: flex;                             /* 안의 요소들을 가로로 정렬 */
+  justify-content: space-between;           /* 좌우 양 끝으로 요소 배치 */
+  align-items: center;                       /* 수직 방향 가운데 정렬 */
+  padding: 20px 40px;                        /* 위아래 20px, 좌우 40px 여백 */
+  background-color: #fff;                    /* 배경 흰색 */
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);     /* 아래 그림자 (살짝 입체감) */
+  position: sticky;                          /* 스크롤해도 상단 고정 */
+  top: 0;                                     /* 화면 가장 위에 위치 */
+  z-index: 10;                                /* 다른 요소들보다 위에 표시 */
+}
+
+.logo {                                      /* 왓챠 로고 텍스트 스타일 */
+  font-size: 24px;                           /* 크기 큼 */
+  font-weight: bold;                         /* 굵게 표시 */
+  color: #ff0558;                            /* 왓챠 고유의 핑크색 */
+}
+
+.nav-menu .btn {                             /* 로그인 버튼 스타일 */
+  margin-left: 16px;                         /* 버튼들 사이 간격 */
+  text-decoration: none;                     /* 밑줄 제거 */
+  padding: 8px 16px;                         /* 안쪽 여백 */
+  border-radius: 4px;        그럼                 /* 버튼 모서리 둥글게 */
+  font-size: 14px;                           /* 글자 크기 적당하게 */
+  color: white;                              /* 글자색 흰색 */
+  background-color: #ff0558;                 /* 배경색 왓챠핑크 */
+}
+
+.nav-menu .btn-outline {                     /* 회원가입 (테두리형) 버튼 */
+  background-color: transparent;             /* 배경 투명 */
+  color: #ff0558;                            /* 글자색만 핑크 */
+  border: 1px solid #ff0558;                 /* 테두리 핑크 */
+}
+
+.main {                                      /* 중앙 메인 영역 */
+  text-align: center;                        /* 가운데 정렬 */
+  padding: 100px 20px;                       /* 위아래 공간 크게 */
+}
+
+.main-title {                                /* 메인 큰 제목 */
+  font-size: 36px;                           /* 큼직한 글씨 */
+  margin-bottom: 20px;                       /* 아래 여백 */
+}
+
+.main-desc {                                 /* 부제목 설명 */
+  font-size: 18px;                           /* 중간 크기 글씨 */
+  color: #555;                               /* 회색 글씨 (조금 연함) */
+  margin-bottom: 40px;                       /* 아래 여백 */
+}
+
+.cta-button {                                /* '지금 시작하기' 버튼 스타일 */
+  display: inline-block;                     /* 줄 바꿈 없는 블록 버튼 */
+  background-color: #ff0558;                 /* 배경 핑크 */
+  color: white;                              /* 글자 흰색 */
+  padding: 12px 24px;                        /* 안쪽 여백 */
+  font-size: 16px;                           /* 글자 크기 */
+  border-radius: 4px;                        /* 둥근 버튼 */
+  text-decoration: none;                     /* 밑줄 없음 */
+}
+
+.footer {                                    /* 페이지 하단 푸터 영역 */
+  text-align: center;                        /* 가운데 정렬 */
+  font-size: 14px;                           /* 글자 작게 */
+  color: #aaa;                               /* 연한 회색 글씨 */
+  padding: 40px 20px;                        /* 여백 넉넉히 */
+  background-color: #f8f8f8;                 /* 배경은 연한 회색 */
+}

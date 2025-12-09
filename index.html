@@ -1,0 +1,123 @@
+<!--
+[watcha-clone 시작화면 구현 - HTML + CSS 버전 (Mac용 수기 주석형)]
+-->
+
+<!-- index.html 파일 내용 시작 -->
+
+<!DOCTYPE html> <!-- HTML5 문서임을 선언 -->
+<html lang="ko"> <!-- 페이지 언어를 한국어로 설정 -->
+
+<head>
+  <meta charset="UTF-8"> <!-- 한글이 깨지지 않도록 UTF-8 문자 인코딩 설정 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- 모바일에서도 반응형 보이도록 설정 -->
+  <title>WATCHA 시작화면 클론</title> <!-- 브라우저 탭에 보일 제목 -->
+  <link rel="stylesheet" href="style.css"> <!-- 외부 스타일 파일 연결 -->
+</head>
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            
+<body>
+  <!-- 상단 네비게이션 영역 -->
+  <header class="navbar"> <!-- 상단 전체 바 영역 -->
+    <div class="logo">WATCHA</div> <!-- 왓챠 로고 글자 -->
+    <div class="nav-menu"> <!-- 오른쪽 메뉴 -->
+      <a href="#" class="btn">로그인</a> <!-- 로그인 버튼 -->
+      <a href="#" class="btn btn-outline">회원가입</a> <!-- 회원가입 버튼 -->
+    </div>
+  </header>
+
+  <!-- 메인 중앙 영역 -->
+  <main class="main"> <!-- 중앙 콘텐츠 영역 -->
+    <h1 class="main-title">당신의 취향을 찾는 여정</h1> <!-- 대표 큰 제목 -->
+    <p class="main-desc">영화 · TV · 책, 지금 당신의 취향을 발견해보세요</p> <!-- 부제목 설명 -->
+    <a href="#" class="cta-button">지금 시작하기</a> <!-- 시작 CTA 버튼 -->
+  </main>
+
+  <!-- 푸터 -->
+  <footer class="footer"> <!-- 하단 정보 영역 -->
+    © 2025 왓챠 클론 프로젝트 by 주빈
+  </footer>
+</body>
+
+</html>
+
+<!-- style.css 파일 내용 시작 (옆에 주석 수기 스타일) -->
+
+/* 페이지 전체 기본 설정 */
+body {                                       /* 전체 페이지 기본 스타일 */
+  margin: 0;                                 /* 기본 여백 제거 */
+  padding: 0;                                /* 안쪽 여백 제거 */
+  font-family: 'Arial', sans-serif;         /* 글꼴 설정 */
+  background-color: #ffffff;                /* 밝은 흰 배경 */
+  color: #111;                               /* 기본 글자색 진회색 */
+}
+
+/* 상단 네비게이션 바 */
+.navbar {                                    /* 상단 바 전체 영역 */
+  display: flex;                             /* 가로 정렬 */
+  justify-content: space-between;           /* 좌우 끝 정렬 */
+  align-items: center;                      /* 수직 가운데 정렬 */
+  padding: 20px 40px;                        /* 위아래 + 좌우 여백 */
+  background-color: #fff;                   /* 배경 흰색 */
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);     /* 살짝 그림자 */
+  position: sticky;                         /* 상단 고정 */
+  top: 0;                                    /* 화면 가장 위에 붙임 */
+}
+
+.logo {                                      /* 왼쪽 로고 스타일 */
+  font-size: 24px;                          /* 글자 크기 */
+  font-weight: bold;                        /* 굵게 */
+  color: #ff0558;                           /* 왓챠 핑크 컬러 */
+}
+
+.nav-menu .btn {                             /* 로그인/회원가입 공통 버튼 */
+  margin-left: 16px;                        /* 버튼 간격 */
+  text-decoration: none;                   /* 밑줄 제거 */
+  padding: 8px 16px;                        /* 여백 */
+  border-radius: 4px;                       /* 둥근 모서리 */
+  font-size: 14px;
+  color: white;                             /* 글자색 흰색 */
+  background-color: #ff0558;                /* 기본 배경 왓챠색 */
+}
+
+.nav-menu .btn-outline {                     /* 테두리형 버튼 (회원가입) */
+  background-color: transparent;           /* 배경 없음 */
+  color: #ff0558;                           /* 글자색만 왓챠핑크 */
+  border: 1px solid #ff0558;                /* 테두리 적용 */
+}
+
+/* 메인 중앙 콘텐츠 영역 */
+.main {
+  text-align: center;                      /* 가운데 정렬 */
+  padding: 100px 20px;                     /* 위아래 여백 크게 */
+}
+
+.main-title {                                /* 큰 제목 스타일 */
+  font-size: 36px;                          /* 글자 크기 */
+  margin-bottom: 20px;                     /* 아래 여백 */
+}
+
+.main-desc {                                 /* 부제목 스타일 */
+  font-size: 18px;
+  color: #555;                              /* 연한 회색 */
+  margin-bottom: 40px;                      /* 아래 여백 */
+}
+
+.cta-button {                                /* 메인 CTA 버튼 */
+  display: inline-block;                   /* 줄 바꿈 없는 버튼 */
+  background-color: #ff0558;                /* 왓챠색 */
+  color: white;                             /* 글자 흰색 */
+  padding: 12px 24px;                       /* 버튼 내부 여백 */
+  font-size: 16px;
+  border-radius: 4px;                       /* 둥글게 */
+  text-decoration: none;                   /* 밑줄 없음 */
+}
+
+/* 푸터 */
+.footer {
+  text-align: center;
+  font-size: 14px;
+  color: #aaa;                              /* 연한 회색 */
+  padding: 40px 20px;
+  background-color: #f8f8f8;               /* 연한 배경 */
+}
+
+/* 끝 */
